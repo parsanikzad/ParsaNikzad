@@ -1,16 +1,21 @@
-## Hi there 👋
+# پارسا نیک زاد | توسعه‌دهنده وب (Front-End & Back-End)
 
-<!--
-**parsanikzad/ParsaNikzad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+سلام! 👋 من پارسا نیک زاد هستم، یه توسعه‌دهنده وب علاقه‌مند به ساختن اپلیکیشن‌های مدرن و کاربردی.
 
-Here are some ideas to get you started:
+**حوزه‌های اصلی فعالیت من:**
+*   طراحی و توسعه **وب‌سایت‌های شخصی**
+*   ساخت **وب‌سایت‌های شرکتی** حرفه‌ای
+*   پیاده‌سازی **فروشگاه‌های آنلاین** (E-commerce) کارآمد
+*   بهینه‌سازی تجربه کاربری (UX/UI)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**تخصص‌ها:**
+*   HTML5, CSS3, JavaScript (Front-End)
+*   PHP & MySQL (Back-End)
+*   Progressive Web Apps (PWA)
+*   SEO & Web Optimization
+
+---
+
+**ارتباط با من:**
+*   **Email:** [parsanikzad1392@gmail.com](mailto:parsa.dev@email.com)
+*   **وب‌سایت/نمونه کار:** [سایت شخصی من](parsanikzad.com)

@@ -17,5 +17,5 @@
 ---
 
 **ارتباط با من:**
-*   **Email:** [parsanikzad1392@gmail.com](mailto:parsa.dev@email.com)
-*   **وب‌سایت/نمونه کار:** [سایت شخصی من](parsanikzad.com)
+*   **Email:** [parsanikzad1392@gmail.com](https://parsanikzad1392@gmail.com)
+*   **وب‌سایت/نمونه کار:** [سایت شخصی من](https://parsanikzad.com)

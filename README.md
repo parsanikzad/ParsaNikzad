@@ -46,11 +46,9 @@
 
 ---
 
-### 📊 GitHub Stats:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=parsanikzad&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-</p>
+<a href="https://ble.ir/ParsaProgrammer">
+  <img src="https://img.shields.io/badge/Bale-ParsaProgrammer-107C41?style=flat&logoColor=white" alt="Bale Messenger" />
+</a>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsanikzad&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />

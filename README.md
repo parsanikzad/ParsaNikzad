@@ -45,17 +45,8 @@
 </p>
 
 ---
-
+To contact me, please contact me at
 <a href="https://ble.ir/ParsaProgrammer">
   <img src="https://img.shields.io/badge/Bale-ParsaProgrammer-107C41?style=flat&logoColor=white" alt="Bale Messenger" />
 </a>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parsanikzad&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/parsanikzad/parsanikzad/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</p>
+Send a message

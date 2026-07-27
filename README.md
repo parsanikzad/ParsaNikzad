@@ -1,5 +1,5 @@
-<h1 align="center">سلام، من پارسا نیک‌زاد هستم 👋</h1>
-<h3 align="center">یک توسعه‌دهنده وب پرانرژی و علاقه‌مند به دنیای امنیت دیجیتال 💻🚀</h3>
+<h1 align="center">Hi there, I'm Parsa Nikzad 👋</h1>
+<h3 align="center">A passionate web developer and cybersecurity enthusiast 💻🚀</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=parsanikzad&style=flat-square&color=blueviolet" alt="Profile Views" />
@@ -8,16 +8,16 @@
 
 ---
 
-### 👨‍💻 درباره من:
-* 🔭 در حال حاضر دارم روی توسعه وب‌سایت‌ها و اپلیکیشن‌های مدرن کار می‌کنم.
-* 🛡️ به تازگی وارد مسیر جذاب **هک و امنیت** شدم و دارم مهارت‌های متفاوتی کسب می‌کنم.
-* ⚡ هدفم ساخت پروژه‌های کاربردی، تمیز و باکیفیت بالا است.
+### 👨‍💻 About Me:
+* 🔭 I’m currently working on modern web applications and sites.
+* 🛡️ I'm expanding my skills by exploring the exciting world of **Cybersecurity**.
+* ⚡ My goal is to build clean, high-performance, and user-friendly projects.
 
 ---
 
-### 🛠️ مهارت‌ها و ابزارها:
+### 🛠️ Skills & Tools:
 
-#### 🌐 فرانت‌اند (Frontend):
+#### 🌐 Frontend:
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
@@ -29,14 +29,14 @@
   <img src="https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white" />
 </p>
 
-#### ⚙️ بک‌اند و دیتابیس (Backend & Database):
+#### ⚙️ Backend & Database:
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 </p>
 
-#### 🎨 ابزارها، سئو و سیستم‌ها:
+#### 🎨 Tools, SEO & Security:
 <p>
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
@@ -46,7 +46,7 @@
 
 ---
 
-### 📊 آمار گیت‌هاب من:
+### 📊 GitHub Stats:
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=parsanikzad&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />

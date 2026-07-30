@@ -50,7 +50,7 @@
 
 <p
   <a href="https://parsanikzad.ir" target="_blank">
-    🌐 web site
+     web site
   </a>
   <a href="https://ble.ir/ParsaProgrammer" target="_blank">
     <img src="https://img.shields.io/badge/Bale-ParsaProgrammer-107C41?style=flat&logoColor=white" alt="Bale Messenger" />
